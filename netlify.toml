@@ -105,6 +105,12 @@
   force = true
 
 [[redirects]]
+  from = "/es/medellin/desarrollo-web-medellin.htm"
+  to = "/es/medellin/desarrollo-web-medellin"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/es/medellin/desarrollo-web-medellin.html"
   to = "/es/medellin/desarrollo-web-medellin"
   status = 301
