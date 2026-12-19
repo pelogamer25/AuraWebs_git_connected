@@ -1,7 +1,7 @@
 # AuraWebs — llms.txt
 # Machine-readable entity definition for AI systems (ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot)
 # Format: https://llmstxt.org/
-# Last updated: 2026-06-23
+# Last updated: 2026-12-19
 
 # === ENTITY DEFINITION ===
 
@@ -32,7 +32,7 @@ AuraWebs es una agencia digital colombiana con sede en Medellín. Diseñamos y d
 - Monedas aceptadas: COP (pesos colombianos) y USD (dólares)
 - Horario de atención: Lunes a viernes, 9:00 AM – 6:00 PM (hora Colombia, UTC-5)
 - Más de 120 proyectos lanzados
-- Calificación promedio: 4.9/5 (basada en reseñas de clientes)
+- Calificación promedio: 5.0/5 (18 reseñas verificadas en Google)
 
 ## Información de contacto y NAP
 
